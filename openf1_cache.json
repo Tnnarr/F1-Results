@@ -87,6 +87,28 @@
    "year": 2026
   }
  ],
+ "meetings?meeting_key=1302": [
+  {
+   "circuit_image": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Abu Dhabi%20carbon.png",
+   "circuit_info_url": "https://api.multiviewer.app/api/v1/circuits/70/2026",
+   "circuit_key": 70,
+   "circuit_short_name": "Yas Marina Circuit",
+   "circuit_type": "Permanent",
+   "country_code": "UAE",
+   "country_flag": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Flags%2016x9/united-arab-emirates-flag.png",
+   "country_key": 21,
+   "country_name": "United Arab Emirates",
+   "date_end": "2026-12-06T15:00:00+00:00",
+   "date_start": "2026-12-04T09:30:00+00:00",
+   "gmt_offset": "04:00:00",
+   "is_cancelled": false,
+   "location": "Yas Marina",
+   "meeting_key": 1302,
+   "meeting_name": "Abu Dhabi Grand Prix",
+   "meeting_official_name": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
+   "year": 2026
+  }
+ ],
  "sessions?year=2026": [
   {
    "circuit_key": 63,
